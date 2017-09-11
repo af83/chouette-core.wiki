@@ -1,0 +1,3 @@
+Welcome to the stif-boiv wiki!
+
+Effectivement Luc...
