@@ -36,6 +36,11 @@ Example:
 [146] pry(File):1> C.a
 => 84
 [147] pry(File):1>
+```
 
-      
+What you want to do is this:
+
+http://rubyfiddle.com/riddles/82e9b/1
+
+
 ```
