@@ -12,8 +12,8 @@ Detailed diagrams of the different parts of the application are available on the
 
 The main development work happens in these repositories:
 
-* [Rails application](https://github.com/af83/).
-* [Java application](https://github.com/af83/).
+* [Rails application](https://github.com/af83/chouette-core).
+* [Java application](https://github.com/af83/chouette-core-iev).
 
 Merge commits should be avoided. Use the following Git commands to get the latest from `master`.
 
@@ -46,7 +46,11 @@ git push origin my_branch
 * [Writing a model](Rails-models)
 * [Writing a controller](Rails-Controller)
 * [Writing a view](Rails-views)
-* [Writing a spec (TODO)](Rails-spec)
 * [Writing a policy (TODO)](/code_rules/policy.md)
 * [Writing a feature (TODO)](/code_rules/feature.md)
 * [I18n](Rails-I18n)
+
+## Test code rules
+
+* [Writing a spec](Rails-spec)
+* [Writing a javascript test](Javascript-test)
