@@ -53,4 +53,4 @@ git push origin my_branch
 ## Test code rules
 
 * [Writing a spec](Rails-spec)
-* [Writing a javascript test](Javascript-test)
+* [Writing a javascript test](Javascript-tests)
