@@ -1,3 +1,7 @@
+## Install
+
+Next you need to install java part and see https://github.com/af83/chouette-core-iev/wiki
+
 ## Domain-specific concepts
 
 A number of domain-specific concepts are used to describe a transport offer (including lines, routes, journey patterns, etc.). These are explained in the [Data Models](Data-Models) document.
