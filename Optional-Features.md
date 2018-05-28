@@ -16,7 +16,9 @@ toolbar.available_features += %w(
   detailed_calendars
   detailed_purchase_windows
   change_locale
-  create_opposite_routes)
+  create_opposite_routes
+  journey_length_in_vehicle_journeys
+  consolidated_offers)
 permissions = Stif::PermissionTranslator.translate(["boiv:edit-offer"]); nil
 
 %w{stop_areas lines companies purchase_windows}.each do |resources|
