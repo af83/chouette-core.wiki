@@ -129,6 +129,18 @@ Ajoute un menu pour sélectionner la langue de l'interface
 Ajoute un action link pour créer l'opposé d'une route
 ![Création de route retour](images/create_opposite.png)
 
+<a id='journey_length_in_vehicle_journeys'></a>
+### Affichage de la longueur d'une route dans l'éditeur de courses [`journey_length_in_vehicle_journeys`]
+
+Affiche la longueur de chaque route (en km) dans l'éditeur d'horaires de courses
+![Affichage de la longueur d'une route](images/journey_length_in_vehicle_journeys.png)
+
+<a id='consolidated_offers'></a>
+### Affichage consolidé des offres [`consolidated_offers`]
+
+Ajoute un mode d'affichage consolidé pour les offres
+![Affichage des offres consolidées](images/consolidated_offers.png)
+
 <a id='code_feature'></a>
 ### Feature 2 [`code_feature`]
 
