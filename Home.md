@@ -1,7 +1,3 @@
-## Install
-
-See [installation manual](Installation-Manual) 
-
 ## Domain-specific concepts
 
 A number of domain-specific concepts are used to describe a transport offer (including lines, routes, journey patterns, etc.). These are explained in the [Data Models](Data-Models) document.
@@ -38,6 +34,10 @@ git push --force-with-lease origin my_branch
 git merge master
 git push origin my_branch
 ```
+
+## Install
+
+See [installation manual](Installation-Manual) 
 
 ## Application configuration
 
