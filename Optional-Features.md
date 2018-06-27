@@ -18,7 +18,8 @@ toolbar.available_features += %w(
   change_locale
   create_opposite_routes
   journey_length_in_vehicle_journeys
-  consolidated_offers)
+  consolidated_offers
+  core_controls)
 permissions = Stif::PermissionTranslator.translate(["boiv:edit-offer"]); nil
 
 %w{stop_areas lines companies purchase_windows}.each do |resources|
@@ -142,6 +143,12 @@ Affiche la longueur de chaque route (en km) dans l'éditeur d'horaires de course
 
 Ajoute un mode d'affichage consolidé pour les offres
 ![Affichage des offres consolidées](images/consolidated_offers.png)
+
+<a id='core_controls'></a>
+### Contrôles sur les objets coeurs de l'application [`core_controls`]
+
+Ajoute des contrôles sur les objets coeurs de l'application
+![Contrôles sur les objets coeurs](images/core_controls.png)
 
 <a id='code_feature'></a>
 ### Feature 2 [`code_feature`]
