@@ -14,6 +14,7 @@ Define the treatment order...
 ### Validate GTFS datas
 
 mandatory attributes
+
 check external references
 
 ### Convert GTFS data in Chouette data
