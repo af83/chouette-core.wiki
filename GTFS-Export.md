@@ -1,4 +1,4 @@
-# Structure de l'import
+# Structure de l'export
 
 L'export créée un zip contenant des fichiers csv.
 
@@ -94,3 +94,26 @@ L'attribut GTFS trip_id est défini aléatoirement.
 
 Si l'attribut wayback de la Route Chouette correspondant au VéhicleJourney est égal à "outbound" alors l'attribut GTFS route_type sera égal à "0", sinon il sera égal à "1".
 
+## stop_times.txt
+
+Un StopTime GTFS sera créé à partir d'un VehicleJourneyAtStop Chouette.
+
+Pour chaque période de chaque VehicleJourney calculée précédemment on créée un StopTime GTFS à partir de chaque VehicleJourneyAtStop du VehicleJourney.
+
+| Chouette::VehicleJourneyAtStop | GTFS StopTime |
+| --- | --- |
+| arrival | arrival_time |
+| name | stop_name |
+| latitude | stop_lat |
+| longitude | stop_lon |
+| comment | stop_desc |
+| url | stop_url |
+| time_zone | stop_timezone |
+
+L'attribut GTFS trip_id est récupéré depuis l'étape précédente.
+
+Les attributs GTFS arrival_time et departure_time sont respectivement calculés en fonction de arrival_time et arrival_day_offset et de departure_time et departure_day_offset pour reproduire le format des horaires GTFS (heure + 24 x offset).
+
+L'attribut GTFS stop_id est l'identifiant GTFS du StopArea associé au VehicleAtStop Chouette.
+
+L'attribut GTFS stop_sequence est égal à l'attribut position de la Route Chouette associée au VehicleJourney.
