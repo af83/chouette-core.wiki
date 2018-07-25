@@ -20,7 +20,7 @@
 * [Writing a spec](Rails-spec)
 * [Writing a javascript test](Javascript-tests)
 
-## Formats d'échanges
+## Exchange format
 ### Neptune
 * Import TODO
 * Export TODO
