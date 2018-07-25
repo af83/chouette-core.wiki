@@ -1,6 +1,6 @@
 # Export structure
 
-L'The export creates a zip containing the following csv files:
+The export creates a zip containing the following csv files:
 - agencies.txt
 - stops.txt
 - routes.txt
