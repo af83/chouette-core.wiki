@@ -19,7 +19,8 @@ toolbar.available_features += %w(
   create_opposite_routes
   journey_length_in_vehicle_journeys
   consolidated_offers
-  core_controls)
+  core_controls
+  routing_constraint_zone_exlusion_in_vehicle_journey)
 permissions = Stif::PermissionTranslator.translate(["boiv:edit-offer"]); nil
 
 %w{stop_areas lines companies purchase_windows}.each do |resources|
@@ -152,6 +153,12 @@ Ajoute des contrôles sur les objets coeurs de l'application
 
 <a id='code_feature'></a>
 ### Feature 2 [`code_feature`]
+
+* Texte explicatif synthétique
+* Capture d'écran
+
+<a id='routing_constraint_zone_exlusion_in_vehicle_journey'></a>
+### Ajout d'Interdiction(s) de Traffic Local sur les courses [`routing_constraint_zone_exlusion_in_vehicle_journey`]
 
 * Texte explicatif synthétique
 * Capture d'écran
