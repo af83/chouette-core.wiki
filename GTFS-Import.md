@@ -48,7 +48,7 @@ Mandatory attributes:
 
 The agency_id attribute isn't mandatory in the GTFS profile, but Chouette::Companies are indexed with this identifier.
 
-### GTFS model to Chouette model converion
+### GTFS model to Chouette model conversion
 
 A GTFS Agency is converted in a Chouette Company.
 
@@ -69,7 +69,7 @@ Mandatory attributes:
 - stop_lat
 - stop_lon
 
-### GTFS model to Chouette model converion
+### GTFS model to Chouette model conversion
 
 A GTFS Stop is converted in a Chouette StopArea.
 
@@ -98,7 +98,7 @@ Mandatory attributes:
 
 The route_type attribute is mandatory in the GTFS profile but isn't imported in Chouette.
 
-### GTFS model to Chouette model converion
+### GTFS model to Chouette model conversion
 
 A GTFS Route is converted in a Chouette Line.
 
@@ -129,7 +129,7 @@ Mandatory attributes:
 - start_date
 - end_date
 
-### GTFS model to Chouette model converion
+### GTFS model to Chouette model conversion
 
 A GTFS Calendar is converted in a combination of a Chouette Timetable and Period. The Timetable will define the Calendar service days, and its Period the begining and ending dates of the GTFS Calendar.
 
@@ -156,7 +156,7 @@ Mandatory attributes:
 - date
 - exception_type
 
-### GTFS model to Chouette model converion
+### GTFS model to Chouette model conversion
 
 A GTFS CalendarDate is converted in a Chouette Date associated with a TimeTable.
 
@@ -178,7 +178,7 @@ Mandatory attributes:
 - service_id
 - trip_id
 
-### GTFS model to Chouette model converion
+### GTFS model to Chouette model conversion
 
 A GTFS Trip is converted in a combination of a Chouette Route, JourneyPattern, and VehicleJourney.
 
@@ -205,7 +205,7 @@ Mandatory attributes:
 - stop_id
 - stop_sequence
 
-### GTFS model to Chouette model converion
+### GTFS model to Chouette model conversion
 
 A GTFS StopTime is converted in a Chouette VehicleJourneyAtStop.
 
