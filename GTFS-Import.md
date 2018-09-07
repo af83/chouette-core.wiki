@@ -73,13 +73,13 @@ Mandatory attributes:
 
 A GTFS Stop is converted in a Chouette StopArea.
 
-| GTFS Stop | Chouette::StopArea |
-| --- | --- |
-| stop_id | registration_number |
-| stop_name | name |
-| stop_lat | latitude |
-| stop_lon | longitude |
-| location_type | area_type |
+| GTFS Stop | Chouette::StopArea | GTFS | GTFS Strict |  
+| --- | --- | --- | --- |
+| stop_id | registration_number | Mandatory | Mandatory |  
+| stop_name | name | Mandatory | Mandatory | Mandatory | 
+| stop_lat | latitude | Optionnal | Optionnal |  
+| stop_lon | longitude | Optionnal | Optionnal |  
+| location_type | area_type | Optionnal | Optionnal |  
 
 The Chouette StopArea default kind is "Commercial" and its confirmed_at attribute is the import time.
 
