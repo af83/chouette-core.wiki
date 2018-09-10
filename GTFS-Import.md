@@ -73,7 +73,7 @@ Mandatory attributes:
 
 A GTFS Stop is converted in a Chouette StopArea.
 
-| GTFS Stop | Chouette::StopArea | GTFS | GTFS Strict |  
+| GTFS Stop | Chouette::StopArea | GTFS checks | Strict GTFS Check |  
 | --- | --- | --- | --- |
 | stop_id | registration_number | Mandatory | Mandatory |  
 | stop_name | name | Mandatory | Mandatory | Mandatory | 
