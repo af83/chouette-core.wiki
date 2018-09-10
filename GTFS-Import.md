@@ -25,7 +25,7 @@ Google's official documentation: https://developers.google.com/transit/gtfs/refe
 
 Some example GTFS files can be found at the following adress: https://developers.google.com/transit/gtfs/examples/gtfs-feed
 
-Chouette try to import all GTFS datas we can import in our internal models. We call GTFS checks for mandatories attributes or verify links between models.  
+Chouette try to import all GTFS datas that it can import in our internal models. We call GTFS checks for mandatories attributes or verify links between models.  
 
 # Files processing
 
