@@ -21,7 +21,7 @@ toolbar.available_features += %w(
   consolidated_offers
   core_controls
   routing_constraint_zone_exclusion_in_vehicle_journey)
-permissions = Stif::PermissionTranslator.translate(["boiv:edit-offer"]); nil
+permissions = Permission.full
 
 %w{stop_areas lines companies purchase_windows}.each do |resources|
   %w{edit update create destroy}.each do |action|
