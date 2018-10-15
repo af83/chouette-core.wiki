@@ -88,6 +88,8 @@ The route_id GTFS attribute is the GTFS identifier from the VehicleJourney's Lin
 
 The service_id GTFS attribute is the period GTFS identifier.
 
+The trip_short_name GTFS attribute is the published_journey_name Chouette attribute.
+
 The GTFS Trips are created with a newly generated trip_id.
 
 If the Chouette VehicleJourney's Route wayback attribute "outbound", the direction_id GTFS attribute will be "0", otherwise it will be "1".
