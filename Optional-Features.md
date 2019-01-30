@@ -20,7 +20,10 @@ toolbar.available_features += %w(
   journey_length_in_vehicle_journeys
   consolidated_offers
   core_controls
-  routing_constraint_zone_exclusion_in_vehicle_journey)
+  core_control_blocks
+  routing_constraint_zone_exclusion_in_vehicle_journey
+  manage_publications
+)
 permissions = Permission.full
 
 %w{stop_areas lines companies purchase_windows}.each do |resources|
@@ -151,8 +154,8 @@ Ajoute un mode d'affichage consolidé pour les offres
 Ajoute des contrôles sur les objets coeurs de l'application
 ![Contrôles sur les objets coeurs](images/core_controls.png)
 
-<a id='code_feature'></a>
-### Feature 2 [`code_feature`]
+<a id='core_control_blocks'></a>
+### Ajout d'un groupe de contrôle sur les arrêts [`core_control_blocks`]
 
 * Texte explicatif synthétique
 * Capture d'écran
@@ -162,3 +165,16 @@ Ajoute des contrôles sur les objets coeurs de l'application
 
 * Texte explicatif synthétique
 * Capture d'écran
+
+<a id='manage_publications'></a>
+### Gestion des publications [`manage_publications`]
+
+* Texte explicatif synthétique
+* Capture d'écran
+
+<a id='code_feature'></a>
+### Feature 2 [`code_feature`]
+
+* Texte explicatif synthétique
+* Capture d'écran
+
