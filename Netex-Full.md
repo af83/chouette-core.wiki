@@ -7,7 +7,7 @@ Here is a complete "NeTEx Full" file example :
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:siri="http://www.siri.org.uk/siri" version="1.04:NO-NeTEx-networktimetable:1.0">
-<PublicationTimestamp>2018-12-18T12:00:00.0Z</PublicationTimestamp>
+  <PublicationTimestamp>2018-12-18T12:00:00.0Z</PublicationTimestamp>
   <ParticipantRef>enRoute</ParticipantRef>
   <dataObjects>
     <CompositeFrame version="any" id="chouette:CompositeFrame:1">
