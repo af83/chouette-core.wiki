@@ -23,6 +23,7 @@ toolbar.available_features += %w(
   core_control_blocks
   routing_constraint_zone_exclusion_in_vehicle_journey
   manage_publications
+  stop_area_routing_constraints
 )
 permissions = Permission.full
 
@@ -172,8 +173,8 @@ Ajoute des contrôles sur les objets coeurs de l'application
 * Texte explicatif synthétique
 * Capture d'écran
 
-<a id='code_feature'></a>
-### Feature 2 [`code_feature`]
+<a id='stop_area_routing_constraints'></a>
+### Interdiction de Trafic entre Arrêts [`stop_area_routing_constraints`]
 
 * Texte explicatif synthétique
 * Capture d'écran
